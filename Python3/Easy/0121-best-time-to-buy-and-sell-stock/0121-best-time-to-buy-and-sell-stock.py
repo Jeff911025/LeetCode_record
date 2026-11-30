@@ -1,8 +1,11 @@
 class Solution:
+    def maxProfit(self, prices: list[int]) -> int:
+        max_profit = self.maxProfit_greedy(prices)
+        return max_profit
 
     # 方法一：單指針 / 貪婪法（最精簡版）
     # 時間複雜度: O(n) | 空間複雜度: O(1)
-    def maxProfit(self, prices: list[int]) -> int:
+    def maxProfit_greedy(self, prices: list[int]) -> int:
         """
         核心思路：只追蹤歷史最低買入點 (buy)，每天直接假設今天賣出，嘗試刷新最大利潤。
         """
