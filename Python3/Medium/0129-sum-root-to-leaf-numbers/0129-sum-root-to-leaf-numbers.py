@@ -28,7 +28,7 @@ class Solution:
     # 時間複雜度: O(n) | 空間複雜度: O(w)（w 為樹的最大寬度）
     def sumNumbers_BFS(self, root: TreeNode | None) -> int:
         """
-        核心思路：（待補）使用 collections.deque 存放 (node, current_sum) 逐層往下推進。
+        核心思路：使用 collections.deque 存放 (node, current_sum) 逐層往下推進。
         """
         if root is None:
             return 0  
