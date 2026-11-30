@@ -71,9 +71,7 @@ class Solution:
             curr = curr.right
         if left_depth == right_depth: return 2**left_depth-1
         return self.countNodes_height_check(root.left) + self.countNodes_height_check(root.right) + 1
-
-        
-
+     
     # 方法三：基礎深度優先遍歷（DFS Naive Traversal）
     # 時間複雜度: O(n) | 空間複雜度: O(log n)
     def countNodes_naive_traversal(self, root: TreeNode | None) -> int:
