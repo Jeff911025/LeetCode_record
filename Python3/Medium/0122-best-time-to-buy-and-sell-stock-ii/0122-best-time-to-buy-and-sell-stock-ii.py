@@ -9,8 +9,6 @@ class Solution:
             if price < prices[i-1]:
                 profit += (prices[i-1]-prices[buy])
                 buy = i
-            # elif price < prices[buy]:
-            #     buy = i
         if buy != len(prices):
             profit += (prices[-1]-prices[buy])
         return profit
