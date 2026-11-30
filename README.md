@@ -10,6 +10,7 @@
 | [0057-insert-interval](https://github.com/Jeff911025/LeetCode_record/tree/main/0057-insert-interval/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0088-merge-sorted-array/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) | Medium |
+| [1840-maximum-building-height](https://github.com/Jeff911025/LeetCode_record/tree/main/C++/Hard/1840-maximum-building-height/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -25,6 +26,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) | Medium |
+| [1840-maximum-building-height](https://github.com/Jeff911025/LeetCode_record/tree/main/C++/Hard/1840-maximum-building-height/) | Hard |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -37,4 +39,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0088-merge-sorted-array/) | Easy |
+| [1840-maximum-building-height](https://github.com/Jeff911025/LeetCode_record/tree/main/C++/Hard/1840-maximum-building-height/) | Hard |
 <!---LeetCode Topics End-->
