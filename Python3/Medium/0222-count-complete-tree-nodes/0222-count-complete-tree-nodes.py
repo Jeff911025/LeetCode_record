@@ -17,9 +17,6 @@ class Solution:
             depth += 1
             current = current.left
 
-        if depth == 0:
-            return 1
-
         # 來找最底下層是到哪個Node
         left = 0
         right = 2**depth-1
