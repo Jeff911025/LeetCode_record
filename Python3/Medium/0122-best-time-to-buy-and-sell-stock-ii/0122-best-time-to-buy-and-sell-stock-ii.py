@@ -1,6 +1,6 @@
 class Solution:
     def maxProfit(self, prices: list[int]) -> int:
-        return self.maxProfit_greedy(prices)
+        return self.maxProfit_dp(prices)
 
     # 方法一：波段高低點法（你的原始直覺版）
     # 時間複雜度: O(n) | 空間複雜度: O(1)
