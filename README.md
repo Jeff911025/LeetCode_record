@@ -13,6 +13,7 @@
 | [0088-merge-sorted-array](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0088-merge-sorted-array/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0169-majority-element](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0189-rotate-array/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) | Medium |
@@ -56,6 +57,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0011-container-with-most-water/) | Medium |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -79,6 +81,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 ## Depth-First Search
 | Problem Name | Difficulty |
