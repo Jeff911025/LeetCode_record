@@ -3,7 +3,6 @@ class Solution:
         """
         Do not return anything, modify nums in-place instead.
         """
-        while k > len(nums):
-            k-=len(nums)
+        k %= len(nums)
         nums[:]=nums[-k:]+nums[:-k]
         
