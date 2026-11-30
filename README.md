@@ -68,15 +68,18 @@
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
+| [0222-count-complete-tree-nodes](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0222-count-complete-tree-nodes](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
+| [0222-count-complete-tree-nodes](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -99,4 +102,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0169-majority-element/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) | Medium |
 <!---LeetCode Topics End-->
