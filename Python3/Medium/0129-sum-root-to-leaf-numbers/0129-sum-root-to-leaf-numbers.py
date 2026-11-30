@@ -6,12 +6,27 @@
 #         self.right = right
 class Solution:
     def sumNumbers(self, root: TreeNode | None) -> int:
-        def accumulate(current_sum,node:TreeNode | None):
-            if node is None:
-                return 0
-            if (node.left is None) and (node.right is None):
-                return current_sum*10+node.val
+        return self.sumNumbers_DFS(root)
+
+    def sumNumbers_DFS(self, root: TreeNode | None, current_sum: int = 0) -> int:
+        """
+        核心思路：利用預設參數 current_sum 將上方累積的數字一路往下傳遞（進位 *10 + val）。
+        注意：必須確認「左右子樹皆為 None（葉子節點）」才結算回傳，避免單邊空節點重複計算。
+        """
+        if root is None:
+            return 0
             
-            return accumulate(current_sum*10+node.val,node.left)+accumulate(current_sum*10+node.val,node.right)
-        
-        return accumulate(0,root)
+        new_sum = current_sum * 10 + root.val
+        if root.left is None and root.right is None:
+            return new_sum
+            
+        return self.sumNumbers_DFS(root.left, new_sum) + self.sumNumbers_DFS(root.right, new_sum)
+
+    # 方法二：廣度優先搜尋（BFS 迭代版 - 預留未來練習區）
+    # 時間複雜度: O(n) | 空間複雜度: O(w)（w 為樹的最大寬度）
+    def sumNumbers_BFS(self, root: TreeNode | None) -> int:
+        """
+        核心思路：（待補）使用 collections.deque 存放 (node, current_sum) 逐層往下推進。
+        """
+        pass
+    
