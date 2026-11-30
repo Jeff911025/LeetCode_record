@@ -1,3 +1,4 @@
+from collections import deque
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
@@ -6,7 +7,8 @@
 #         self.right = right
 class Solution:
     def sumNumbers(self, root: TreeNode | None) -> int:
-        return self.sumNumbers_DFS(root)
+        # return self.sumNumbers_DFS(root)
+        return self.sumNumbers_BFS(root)
 
     def sumNumbers_DFS(self, root: TreeNode | None, current_sum: int = 0) -> int:
         """
@@ -28,5 +30,21 @@ class Solution:
         """
         核心思路：（待補）使用 collections.deque 存放 (node, current_sum) 逐層往下推進。
         """
-        pass
+        if root is None:
+            return 0  
+        d = deque()
+        total_sum,current_sum = 0,0
+        current_sum += root.val
+        d.append((root, current_sum))
+        while d:
+            (node,current_sum) = d.popleft()
+            if node.left is not None:
+                d.append((node.left,current_sum*10+node.left.val))
+            if node.right is not None:
+                d.append((node.right,current_sum*10+node.right.val))
+            if (node.right is None)and(node.left is None):
+                total_sum += current_sum
+        return total_sum
+
+
     
