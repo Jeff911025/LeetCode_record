@@ -12,6 +12,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0088-merge-sorted-array/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0189-rotate-array](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0189-rotate-array/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) | Medium |
 | [1840-maximum-building-height](https://github.com/Jeff911025/LeetCode_record/tree/main/C++/Hard/1840-maximum-building-height/) | Hard |
 ## Two Pointers
@@ -22,6 +23,7 @@
 | [0027-remove-element](https://github.com/Jeff911025/LeetCode_record/tree/main/0027-remove-element/) | Easy |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0088-merge-sorted-array/) | Easy |
+| [0189-rotate-array](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0189-rotate-array/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -30,6 +32,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0189-rotate-array](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0189-rotate-array/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) | Medium |
 | [1840-maximum-building-height](https://github.com/Jeff911025/LeetCode_record/tree/main/C++/Hard/1840-maximum-building-height/) | Hard |
 ## Design
