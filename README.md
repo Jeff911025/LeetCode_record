@@ -14,6 +14,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0130-surrounded-regions](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0130-surrounded-regions/) | Medium |
 | [0169-majority-element](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0189-rotate-array/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) | Medium |
@@ -93,6 +94,7 @@
 | ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
+| [0130-surrounded-regions](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0130-surrounded-regions/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -109,4 +111,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0130-surrounded-regions](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0130-surrounded-regions/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0130-surrounded-regions](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0130-surrounded-regions/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0130-surrounded-regions](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0130-surrounded-regions/) | Medium |
 <!---LeetCode Topics End-->
