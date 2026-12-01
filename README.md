@@ -17,6 +17,7 @@
 | [0130-surrounded-regions](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0130-surrounded-regions/) | Medium |
 | [0169-majority-element](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Easy/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0189-rotate-array/) | Medium |
+| [0200-number-of-islands](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0200-number-of-islands/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) | Medium |
 | [1840-maximum-building-height](https://github.com/Jeff911025/LeetCode_record/tree/main/C++/Hard/1840-maximum-building-height/) | Hard |
 ## Two Pointers
@@ -95,6 +96,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0130-surrounded-regions](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0130-surrounded-regions/) | Medium |
+| [0200-number-of-islands](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0200-number-of-islands/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -115,12 +117,15 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0130-surrounded-regions/) | Medium |
+| [0200-number-of-islands](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0200-number-of-islands/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0130-surrounded-regions/) | Medium |
+| [0200-number-of-islands](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0200-number-of-islands/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0130-surrounded-regions/) | Medium |
+| [0200-number-of-islands](https://github.com/Jeff911025/LeetCode_record/tree/main/Python3/Medium/0200-number-of-islands/) | Medium |
 <!---LeetCode Topics End-->
